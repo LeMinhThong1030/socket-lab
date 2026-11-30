@@ -1,0 +1,42 @@
+# .gitignore for C / embedded projects. Copy into a repo as .gitignore.
+
+# Build output
+*.o
+*.a
+*.so
+*.so.*
+*.elf
+*.bin
+*.hex
+*.map
+*.d
+build/
+out/
+
+# Binaries without extensions: list each one by its path from the repo root.
+# Write "lanchat/lanchat", not just "lanchat": a bare name would also ignore the lanchat/ folder.
+/listener
+/talker
+/selectserver
+/lanchat/lanchat
+
+# Debug and analysis
+core
+core.*
+vgcore.*
+*.pcap
+*.pcapng
+
+# Editors and code-navigation tools
+*.swp
+*~
+tags
+cscope.*
+compile_commands.json
+.cache/
+.vscode/
+
+# Secrets: never commit
+.env
+*.pem
+*.key
